@@ -1,3 +1,3 @@
-Welcome to the GeneHackman wiki!
+## Welcome to the GeneHackman wiki!
 
-Common Errors
+[[Common Errors|Common Errors]]
