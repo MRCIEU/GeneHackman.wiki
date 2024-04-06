@@ -1,3 +1,17 @@
+## SSH Disconnection While Pipeline is Running
+
+It is recommended that you run all snakemake commends in a `tmux` session, so they will continue running even if you get disconnected.
+
+Some basic commands to get started are:
+* `tmux new -s snakemake` starts a new session
+* `./run_pipeline.sh ...` run the snakemake pipeline here
+* `crtl+b d` detaches from a current session
+* `tmux ls`
+* `tmux attach -t snakemake` reattaches to a session
+*  `exit` kills the tmux session if you are inside it
+* `tmux kill-session -t snakemake` kills the tmux session if outside of it
+
+
 ## Out of memory error:
 
 If slurm runs out of memory, it might give an error similar to these:
