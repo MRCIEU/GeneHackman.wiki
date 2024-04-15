@@ -27,3 +27,6 @@ If this is the case, you can edit the corresponding rule in either
 
 You will see a `resources` block with `mem`.  You can increase the values in that if you need to.
 
+## Locked directory
+
+If snakemake is cancelled halfway through execution, the directory can be left in a locked state.  To unlock, please add `--unlock` to the `snakemake` or `./run_pipeline.sh` command, this will unlock, and you can run your previous command as normal.
