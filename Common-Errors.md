@@ -29,4 +29,11 @@ You will see a `resources` block with `mem`.  You can increase the values in tha
 
 ## Locked directory
 
-If snakemake is cancelled halfway through execution, the directory can be left in a locked state.  To unlock, please add `--unlock` to the `snakemake` or `./run_pipeline.sh` command, this will unlock, and you can run your previous command as normal.
+If snakemake is cancelled halfway through execution, the directory can be left in a locked state:
+
+```
+LockException:
+Error: Directory cannot be locked. Please make sure that no other Snakemake process is trying to create the same files in the following directory:
+```
+
+To unlock, please add `--unlock` to the `snakemake` or `./run_pipeline.sh` command, this will unlock, and you can run your previous command as normal.
